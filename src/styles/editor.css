@@ -1,0 +1,209 @@
+
+.editor-workspace {
+  min-height: 100vh;
+  background: #101018;
+  color: white;
+}
+
+.editor-toolbar {
+  height: 65px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #191927;
+  border-bottom: 1px solid #343448;
+  position: relative;
+  z-index: 2;
+}
+
+.editor-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c4b5fd;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.editor-project-name {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.editor-project-name strong {
+  font-size: 14px;
+}
+
+.editor-project-name span {
+  color: #a1a1aa;
+  font-size: 10px;
+}
+
+.editor-toolbar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.editor-toolbar-actions button,
+.code-toolbar button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  background: #29293a;
+  border: 1px solid #41415a;
+  color: #d1d1df;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.editor-toolbar-actions button.active,
+.code-toolbar button.selected {
+  background: #7041d8;
+  border-color: #a78bfa;
+  color: white;
+}
+
+.editor-toolbar-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.editor-toolbar-actions .editor-save {
+  background: #8b5cf6;
+  color: white;
+  border-color: #8b5cf6;
+}
+
+.editor-main {
+  min-width: 0;
+  min-height: calc(100vh - 65px);
+}
+
+.visual-workspace {
+  min-height: calc(100vh - 65px);
+  display: flex;
+  flex-direction: column;
+}
+
+.preview-toolbar {
+  height: 55px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #191927;
+  border-bottom: 1px solid #343448;
+  color: #d1d1df;
+  font-size: 12px;
+}
+
+.preview-toolbar div {
+  display: flex;
+  gap: 8px;
+}
+
+.preview-toolbar button {
+  background: #29293a;
+  color: #d1d1df;
+  border: 1px solid #41415a;
+  border-radius: 6px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.preview-toolbar button.selected {
+  background: #7041d8;
+  border-color: #a78bfa;
+  color: white;
+}
+
+.preview-stage {
+  min-height: calc(100vh - 120px);
+  padding: 25px;
+  background: #11111b;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: auto;
+}
+
+.website-preview {
+  width: 100%;
+  height: calc(100vh - 170px);
+  min-height: 650px;
+  border: none;
+  border-radius: 9px;
+  background: white;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+  transition: width 0.3s ease;
+}
+
+.website-preview.mobile {
+  width: 390px;
+  min-width: 320px;
+  height: 750px;
+  min-height: 750px;
+  border: 5px solid #39394b;
+  border-radius: 22px;
+}
+
+.code-toolbar {
+  height: 55px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 18px;
+  background: #191927;
+  border-bottom: 1px solid #343448;
+}
+
+.code-editor {
+  background: #282c34;
+  min-height: calc(100vh - 120px);
+}
+
+.code-editor .cm-editor {
+  font-size: 13px;
+}
+
+.editor-not-found {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 15px;
+  text-align: center;
+  color: white;
+}
+
+.editor-not-found a {
+  color: #a78bfa;
+}
+
+@media (max-width: 650px) {
+  .editor-toolbar {
+    padding: 0 10px;
+    gap: 8px;
+  }
+
+  .editor-back span {
+    display: none;
+  }
+
+  .editor-toolbar-actions button {
+    padding: 8px;
+    font-size: 10px;
+  }
+
+  .editor-project-name strong {
+    font-size: 11px;
+  }
+
+  .preview-stage {
+    padding: 10px;
+  }
+}
